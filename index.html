@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年元旦祝福 - 祝云轩及家人</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        /* 标题区域 */
+        .header {
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .main-title {
+            font-size: 3.2rem;
+            color: #c62828;
+            text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            animation: fadeInDown 1s ease-out;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+        
+        .year-badge {
+            display: inline-block;
+            background-color: #1a237e;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin-top: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+        }
+        
+        /* 卡片布局 */
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 320px;
+            min-height: 380px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-black {
+            border-top: 8px solid #263238;
+        }
+        
+        .card-red {
+            border-top: 8px solid #c62828;
+        }
+        
+        .card-green {
+            border-top: 8px solid #2e7d32;
+        }
+        
+        .card-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .card-black .card-icon {
+            background-color: #263238;
+        }
+        
+        .card-red .card-icon {
+            background-color: #c62828;
+        }
+        
+        .card-green .card-icon {
+            background-color: #2e7d32;
+        }
+        
+        .card-title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #1a237e;
+        }
+        
+        .card-text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 20px;
+        }
+        
+        .blessing {
+            font-style: italic;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        /* 祝福语区域 */
+        .blessing-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeIn 1.5s ease-out 0.5s both;
+        }
+        
+        .blessing-title {
+            color: #c62828;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .blessing-content {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #333;
+            text-align: center;
+        }
+        
+        .blessing-content strong {
+            color: #1a237e;
+        }
+        
+        /* 交互按钮 */
+        .interactive-section {
+            margin-bottom: 40px;
+        }
+        
+        .action-btn {
+            background: linear-gradient(to right, #c62828, #d32f2f);
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            font-size: 1.4rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 6px 15px rgba(198, 40, 40, 0.3);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .action-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(198, 40, 40, 0.4);
+        }
+        
+        .action-btn:active {
+            transform: scale(0.98);
+        }
+        
+        /* 动画效果 */
+        .firework {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        
+        .snowflake {
+            position: fixed;
+            background-color: #e3f2fd;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.8;
+        }
+        
+        /* 页脚 */
+        .footer {
+            color: #666;
+            font-size: 1.1rem;
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        /* 动画关键帧 */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 1100px) {
+            .cards-container {
+                gap: 20px;
+            }
+            
+            .card {
+                width: 300px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .cards-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .card {
+                width: 90%;
+                max-width: 400px;
+            }
+            
+            .blessing-section {
+                padding: 25px;
+            }
+            
+            .blessing-title {
+                font-size: 2rem;
+            }
+            
+            .blessing-content {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 标题区域 -->
+        <header class="header">
+            <h1 class="main-title">2026年元旦快乐</h1>
+            <h2 class="subtitle">祝云轩及家人新年快乐，心想事成！</h2>
+            <div class="year-badge">2026</div>
+        </header>
+        
+        <!-- 卡片布局 -->
+        <div class="cards-container">
+            <!-- 黑色卡片 - 祝云轩 -->
+            <div class="card card-black" id="card-yunxuan">
+                <div class="card-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3 class="card-title">祝云轩</h3>
+                <p class="card-text">愿你在新的一年里学业进步，健康快乐，实现所有美好愿望！</p>
+                <p class="blessing">点击卡片接收祝福</p>
+            </div>
+            
+            <!-- 红色卡片 - 爸爸 -->
+            <div class="card card-red" id="card-dad">
+                <div class="card-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3 class="card-title">爸爸</h3>
+                <p class="card-text">祝爸爸新年快乐，工作顺利，身体健康，笑口常开！</p>
+                <p class="blessing">点击卡片接收祝福</p>
+            </div>
+            
+            <!-- 绿色卡片 - 妈妈 -->
+            <div class="card card-green" id="card-mom">
+                <div class="card-icon">
+                    <i class="fas fa-user-heart"></i>
+                </div>
+                <h3 class="card-title">妈妈</h3>
+                <p class="card-text">祝妈妈新年快乐，青春永驻，万事如意，幸福安康！</p>
+                <p class="blessing">点击卡片接收祝福</p>
+            </div>
+        </div>
+        
+        <!-- 祝福语区域 -->
+        <section class="blessing-section">
+            <h2 class="blessing-title">新年祝福</h2>
+            <div class="blessing-content" id="dynamic-blessing">
+                亲爱的<strong>祝云轩</strong>以及<strong>爸爸妈妈</strong>：<br><br>
+                愿2026年带给你们健康、快乐与成功！<br>
+                愿每一个梦想都绽放光芒，每一份努力都有回报。<br>
+                元旦快乐，阖家幸福，万事如意！
+            </div>
+        </section>
+        
+        <!-- 交互按钮 -->
+        <section class="interactive-section">
+            <button class="action-btn" id="show-fireworks">
+                <i class="fas fa-fire"></i> 绽放节日烟花
+            </button>
+            <button class="action-btn" id="change-blessing" style="margin-left: 20px; background: linear-gradient(to right, #2e7d32, #43a047);">
+                <i class="fas fa-gift"></i> 切换祝福语
+            </button>
+        </section>
+        
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>温馨祝福送给最亲爱的家人 | 2026年元旦</p>
+            <p style="margin-top: 10px; font-size: 1rem;">点击卡片和按钮体验交互效果</p>
+        </footer>
+    </div>
+    
+    <!-- 烟花和雪花元素将通过JS动态生成 -->
+    
+    <script>
+        // 祝福语库
+        const blessings = [
+            "愿2026年为祝云轩全家带来无尽欢乐、健康平安和事业学业双丰收！",
+            "新的一年，愿你们的生活如诗如画，幸福如蜜，好运连连，心想事成！",
+            "元旦来临，祝云轩及家人：健康是福，平安是喜，快乐是金，团圆是宝！",
+            "愿2026年的每一天都充满阳光，每一刻都洋溢欢笑，每一步都走向成功！",
+            "祝福云轩学业进步，爸爸妈妈工作顺利，全家幸福美满，元旦快乐！"
+        ];
+        
+        // 动态祝福语元素
+        const dynamicBlessing = document.getElementById('dynamic-blessing');
+        let blessingIndex = 0;
+        
+        // 祝福语切换功能
+        document.getElementById('change-blessing').addEventListener('click', function() {
+            blessingIndex = (blessingIndex + 1) % blessings.length;
+            
+            // 添加淡出效果
+            dynamicBlessing.style.opacity = '0';
+            dynamicBlessing.style.transition = 'opacity 0.5s';
+            
+            setTimeout(() => {
+                dynamicBlessing.innerHTML = blessings[blessingIndex];
+                dynamicBlessing.style.opacity = '1';
+                
+                // 添加烟花效果
+                createFireworks(3);
+            }, 500);
+        });
+        
+        // 卡片点击效果
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            card.addEventListener('click', function() {
+                // 添加点击动画
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'translateY(-15px)';
+                }, 200);
+                
+                // 根据卡片ID显示不同祝福
+                let cardName = '';
+                if (this.id === 'card-yunxuan') cardName = '祝云轩';
+                else if (this.id === 'card-dad') cardName = '爸爸';
+                else if (this.id === 'card-mom') cardName = '妈妈';
+                
+                // 显示临时祝福
+                const originalHTML = this.querySelector('.card-text').innerHTML;
+                this.querySelector('.card-text').innerHTML = `祝福${cardName}新年快乐，心想事成！`;
+                this.querySelector('.card-text').style.color = '#c62828';
+                this.querySelector('.card-text').style.fontWeight = 'bold';
+                
+                // 3秒后恢复
+                setTimeout(() => {
+                    this.querySelector('.card-text').innerHTML = originalHTML;
+                    this.querySelector('.card-text').style.color = '';
+                    this.querySelector('.card-text').style.fontWeight = '';
+                }, 2000);
+                
+                // 创建烟花
+                const rect = this.getBoundingClientRect();
+                createFirework(rect.left + rect.width/2, rect.top + rect.height/2);
+            });
+        });
+        
+        // 烟花效果
+        function createFirework(x, y) {
+            const firework = document.createElement('div');
+            firework.className = 'firework';
+            firework.style.left = x + 'px';
+            firework.style.top = y + 'px';
+            firework.style.backgroundColor = getRandomColor();
+            document.body.appendChild(firework);
+            
+            // 爆炸效果
+            const particles = 15;
+            for (let i = 0; i < particles; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'firework';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+                particle.style.backgroundColor = getRandomColor();
+                document.body.appendChild(particle);
+                
+                // 随机方向运动
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 2 + Math.random() * 3;
+                const vx = Math.cos(angle) * speed;
+                const vy = Math.sin(angle) * speed;
+                
+                // 动画
+                let posX = 0, posY = 0;
+                const animate = () => {
+                    posX += vx;
+                    posY += vy;
+                    particle.style.transform = `translate(${posX}px, ${posY}px)`;
+                    particle.style.opacity = parseFloat(particle.style.opacity || 1) - 0.02;
+                    
+                    if (parseFloat(particle.style.opacity || 1) > 0) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        document.body.removeChild(particle);
+                    }
+                };
+                
+                animate();
+            }
+            
+            // 移除主烟花
+            setTimeout(() => {
+                if (firework.parentNode) {
+                    document.body.removeChild(firework);
+                }
+            }, 800);
+        }
+        
+        // 创建多个烟花
+        function createFireworks(count) {
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight * 0.8;
+                    createFirework(x, y);
+                }, i * 300);
+            }
+        }
+        
+        // 烟花按钮事件
+        document.getElementById('show-fireworks').addEventListener('click', function() {
+            createFireworks(8);
+            
+            // 按钮效果
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                this.style.transform = '';
+            }, 200);
+        });
+        
+        // 随机颜色生成
+        function getRandomColor() {
+            const colors = ['#c62828', '#2e7d32', '#1a237e', '#ff8f00', '#6a1b9a'];
+            return colors[Math.floor(Math.random() * colors.length)];
+        }
+        
+        // 创建雪花效果
+        function createSnowflakes() {
+            const snowflakeCount = 30;
+            
+            for (let i = 0; i < snowflakeCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                
+                // 随机大小
+                const size = Math.random() * 8 + 4;
+                snowflake.style.width = size + 'px';
+                snowflake.style.height = size + 'px';
+                
+                // 随机起始位置
+                snowflake.style.left = Math.random() * 100 + 'vw';
+                snowflake.style.top = '-20px';
+                
+                // 随机透明度
+                snowflake.style.opacity = Math.random() * 0.6 + 0.3;
+                
+                document.body.appendChild(snowflake);
+                
+                // 动画
+                animateSnowflake(snowflake);
+            }
+        }
+        
+        // 雪花动画
+        function animateSnowflake(snowflake) {
+            const startX = parseFloat(snowflake.style.left);
+            const speed = Math.random() * 2 + 1;
+            const swing = Math.random() * 50;
+            const swingSpeed = Math.random() * 0.02 + 0.01;
+            
+            let y = -20;
+            let time = 0;
+            
+            const animate = () => {
+                y += speed;
+                time += swingSpeed;
+                
+                const x = startX + Math.sin(time) * swing;
+                
+                snowflake.style.left = x + 'px';
+                snowflake.style.top = y + 'px';
+                
+                // 如果雪花超出视窗底部，重新开始
+                if (y < window.innerHeight + 20) {
+                    requestAnimationFrame(animate);
+                } else {
+                    // 重置雪花位置
+                    snowflake.style.top = '-20px';
+                    y = -20;
+                    requestAnimationFrame(animate);
+                }
+            };
+            
+            animate();
+        }
+        
+        // 页面加载完成后初始化
+        window.addEventListener('load', function() {
+            // 创建雪花
+            createSnowflakes();
+            
+            // 初始淡入效果
+            document.querySelector('.blessing-section').style.animation = 'fadeIn 1.5s ease-out 0.5s both';
+            
+            // 为卡片添加浮动动画
+            const cardElements = document.querySelectorAll('.card');
+            cardElements.forEach((card, index) => {
+                card.style.animation = `float 3s ease-in-out ${index * 0.2}s infinite`;
+            });
+        });
+    </script>
+</body>
+</html>
